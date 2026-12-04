@@ -1,7 +1,90 @@
+/* shared external css file for my cats website */
+
 body {
-  background-color: lightblue;
+  background-color: #ccffcc;
+  color: #000000;
+  font-family: "Times New Roman", Times, serif;
+  margin: 15px;
 }
 
 h1 {
-  color: darkblue;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  color: #000080;
+  background-color: #ffff99;
+  border: 3px solid #000000;
+  padding: 8px;
+  text-align: center;
+}
+
+h2 {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  color: #800000;
+  text-decoration: underline;
+}
+
+h3 {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  color: #006600;
+}
+
+/* navigation table styling */
+table.navbar {
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  width: 100%;
+  text-align: center;
+}
+
+table.navbar td {
+  padding: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+/* links */
+a:link {
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #551a8b;
+}
+
+a:hover {
+  background-color: #ffff00;
+  color: #ff0000;
+}
+
+/* main content box (box layout style) */
+.mainbox {
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  padding: 15px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+/* simple image borders */
+img {
+  border: 3px solid #000000;
+  margin: 5px;
+}
+
+/* accessibility skip link */
+.skiplink {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 4px 8px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* footer */
+.footerbox {
+  background-color: #eeeeee;
+  border: 2px dashed #000000;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
 }
